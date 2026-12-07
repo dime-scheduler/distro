@@ -1,9 +1,9 @@
-# Dime.Scheduler v0.6.7
+# Dime.Scheduler v0.6.9
 
 | Asset | SHA256 |
 | --- | --- |
-| [dime-scheduler-desktop_0.6.7_x64-setup.exe](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.7/dime-scheduler-desktop_0.6.7_x64-setup.exe) | `c7d6a4a511add97302507a67c1dbec11ea9192c5f4cd91c89bdaa938f33a40a5` |
-| [dime-scheduler-desktop.exe](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.7/dime-scheduler-desktop.exe) (portable) | `3f586975aae475437d777f96cbe8f172c45f21714e09d3415f4b835cc4e3fbbc` |
-| [dime-scheduler-desktop_0.6.7_universal.dmg](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.7/dime-scheduler-desktop_0.6.7_universal.dmg) (macOS) | `41dba7640a2d5b544cf48532556dbea2ec0ac840fb032c29bd0f43762b2151c1` |
+| [dime-scheduler-desktop_0.6.9_x64-setup.exe](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.9/dime-scheduler-desktop_0.6.9_x64-setup.exe) | `68ec62dfd1f652f18796340b069477dd6fd068c04025ddfa6a53db91afb1806b` |
+| [dime-scheduler-desktop.exe](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.9/dime-scheduler-desktop.exe) (portable) | `1d58859aa3200a7f96fd8b7c5ee44ffbb1fe6b376fbd35f1ad7dfd6bcb56350d` |
+| [dime-scheduler-desktop_0.6.9_universal.dmg](https://github.com/dime-scheduler/distro/releases/download/desktop-v0.6.9/dime-scheduler-desktop_0.6.9_universal.dmg) (macOS) | `18ae2b9413ee69c16bb39e2e3a08abae6c9151bbdfbe46ca1e939e37f3ca6dbd` |
 
 See the [Scoop manifest](../desktop.json) for install paths.
