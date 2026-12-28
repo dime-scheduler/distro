@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-    "version": "0.8.0",
+    "version": "0.9.0",
     "description": "Dime.Scheduler desktop time tracker",
     "homepage": "https://www.dimescheduler.com",
     "license": {
@@ -10,8 +10,8 @@
     "notes": "Requires the Microsoft Edge WebView2 runtime (included with Windows 10/11).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dime-scheduler/distro/releases/download/desktop-v0.8.0/dime-scheduler-desktop.exe",
-            "hash": "bf2ac2a8dae4d0e71b6d5dcfa63f43f8dc38565e16550bfa490d9cf427e9f282"
+            "url": "https://github.com/dime-scheduler/distro/releases/download/desktop-v0.9.0/dime-scheduler-desktop.exe",
+            "hash": "46802a7456833f89564b1000bde8ae36683f4a0bd5ff3a8aac9f9a62f57a33c0"
         }
     },
     "bin": [["dime-scheduler-desktop.exe", "dimescheduler-desktop"]],
