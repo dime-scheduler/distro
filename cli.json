@@ -1,12 +1,12 @@
 {
-    "version": "0.15.1",
+    "version": "0.16.0",
     "architecture": {
         "64bit": {
-            "url": "https://stdimescheduler.blob.core.windows.net/cli/v0.15.1/dimescheduler_0.15.1_windows_x86_64.zip",
+            "url": "https://stdimescheduler.blob.core.windows.net/cli/v0.16.0/dimescheduler_0.16.0_windows_x86_64.zip",
             "bin": [
                 "dimescheduler.exe"
             ],
-            "hash": "68ea280e2d082c900370635a8f6adf741488f204075a503db28261ff5c69c205"
+            "hash": "71c910499e622c9552f3f3b386e73d65f8483b5e814cb634a4195c9b1fc4a12e"
         }
     },
     "homepage": "https://github.com/dime-scheduler/distro",
