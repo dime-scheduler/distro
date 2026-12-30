@@ -5,21 +5,21 @@
 class Cli < Formula
   desc "Official Dime.Scheduler CLI"
   homepage "https://github.com/dime-scheduler/distro"
-  version "0.15.1"
+  version "0.16.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://stdimescheduler.blob.core.windows.net/cli/v0.15.1/dimescheduler_0.15.1_darwin_x86_64.tar.gz"
-      sha256 "51e8febc3a85e5af29d2473754d3548ff8ef6b419986305d3392e9ecd4aaed9d"
+      url "https://stdimescheduler.blob.core.windows.net/cli/v0.16.0/dimescheduler_0.16.0_darwin_x86_64.tar.gz"
+      sha256 "a26116714d63b95f19df7470dc6f2a7574aa19f12a8bc57fa55c31d9deb672e3"
 
       define_method(:install) do
         bin.install "dimescheduler"
       end
     end
     if Hardware::CPU.arm?
-      url "https://stdimescheduler.blob.core.windows.net/cli/v0.15.1/dimescheduler_0.15.1_darwin_arm64.tar.gz"
-      sha256 "e037f8d3775e56e9cac7b659593f0c948caffc94315c9394700494aec28c80ce"
+      url "https://stdimescheduler.blob.core.windows.net/cli/v0.16.0/dimescheduler_0.16.0_darwin_arm64.tar.gz"
+      sha256 "45b4edf1344bc9f4f1902b427fe73e99a49e7a71d5e5252dce4b07107f81598b"
 
       define_method(:install) do
         bin.install "dimescheduler"
@@ -29,15 +29,15 @@ class Cli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://stdimescheduler.blob.core.windows.net/cli/v0.15.1/dimescheduler_0.15.1_linux_x86_64.tar.gz"
-      sha256 "a4be45dbbddd836ff3151fa4ce272fecd2d7f59e6ca8647c915b468b923ee9c8"
+      url "https://stdimescheduler.blob.core.windows.net/cli/v0.16.0/dimescheduler_0.16.0_linux_x86_64.tar.gz"
+      sha256 "2da7f458024dec6be2fd8c83309c6a3262c41b4fa47145630f55c929efba7651"
       define_method(:install) do
         bin.install "dimescheduler"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://stdimescheduler.blob.core.windows.net/cli/v0.15.1/dimescheduler_0.15.1_linux_arm64.tar.gz"
-      sha256 "80213968d02149173bcea32f3395dd02dbee433f1e0eeb7fecc8f2a5740aaabf"
+      url "https://stdimescheduler.blob.core.windows.net/cli/v0.16.0/dimescheduler_0.16.0_linux_arm64.tar.gz"
+      sha256 "9ca15586e144657faeb0e433c35c91d981d46a6fb828a5b220d6e0c3fb1786c9"
       define_method(:install) do
         bin.install "dimescheduler"
       end
